@@ -1,0 +1,3 @@
+Node seems like a really cool system, but I have always had a hard time comprehending code with out live examples. That learning type just sticks better with me. I am getting better at ES6, but there were still at least twice as many introductions as I thought I knew already in just a couple of articles. I understand the TDD concept, but I thought I was doing ok just figuring out how to pass tests, writing them is proving difficult at first. I am guessing that we will be going over the different types of nodes in class, but memorizing them and their uses didn't stick with the one read through. 
+
+P.S. Apologies for incorrect posting to the replies 
