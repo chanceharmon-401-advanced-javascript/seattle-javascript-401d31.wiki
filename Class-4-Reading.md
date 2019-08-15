@@ -1,0 +1,4 @@
+The idea of data modeling is to create some type of standard to prep data to be stored in a data base. By developing industry standards it helps make sure that all the data that needs to be stored is actually being stored, and that the security of the data is maintainable by all entities that use the data base. There are 3 main types of modeling:
+Conceptual = Defines what type of data the system contains. Typically used by business and Data Architects. It defines the over flow and scope of the model.
+Logical = Defines how the data should to be implemented. It's a technical roadmap of the process needed to get the data to the data base.
+Physical = Defines how the data will be implemented. Usually designed at the developer level. Contains the processes of actually getting the data to the data base.
