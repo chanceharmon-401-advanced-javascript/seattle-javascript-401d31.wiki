@@ -1,0 +1,1 @@
+Basically this was an in depth reading on the Internet of Things. A good review on request response protocol, although I am still pretty unclear on what REST is, or what it means more specifically. Swagger looks pretty awesome, anything to make life a little easier is always better.
