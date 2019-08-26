@@ -1,0 +1,1 @@
+I get the concepts of tokens and signatures and authentication. However, there are a lot of terms that I don't have committed to memory yet, so would like to see them in action to start to put memory markers of what is used when and why it is used in that sequence. The cheat sheet is definitely saved to my bookmarks.
