@@ -1,0 +1,1 @@
+Reading about JWT's. They are a compact way to securely send authorization tokens between the user and the app. They don't encrypt information, so you should not put sensitive information inside them, but they are secure in the sense of that they can't be tampered with and you can verify that the person or service sending the token are really who they say they are.
