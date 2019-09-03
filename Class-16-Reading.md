@@ -1,0 +1,1 @@
+Event Driven Applications. From what I understand from the reading they are kind of like additional properties you can add to functions, so that when an event does happen the functions that share this property all begin their process in the order they are written. Kind of like a multi function call based on whatever type of event they are assigned to.
