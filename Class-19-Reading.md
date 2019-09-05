@@ -1,0 +1,1 @@
+Socket IO Namespaces. These are a way to create paths on the socket. You can limit clients to specific paths, or give them the access to all channels depending on the permissions you want them to have.Kind of like a subset chat room in a bigger collective of chats.
