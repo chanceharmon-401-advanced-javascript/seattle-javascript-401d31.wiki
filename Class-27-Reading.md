@@ -1,0 +1,1 @@
+I tried to absorb as much as I could, but I have a hard time testing to begin with. It was just like reading a technical manual, so if I followed along I could pass what the example was, but I do remember or cement a concept that way. I need to see someone do it live, and talk about what is happening in each step before I begin to understand how the process works.
