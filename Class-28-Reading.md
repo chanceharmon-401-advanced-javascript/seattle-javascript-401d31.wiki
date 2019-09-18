@@ -1,0 +1,1 @@
+Understanding state and how it effects all actions of React. State being changed is what React is looking for when deciding to make changes to the DOM. Making sure that the state of each module is properly set when changes are made ensures proper function of the web page.
