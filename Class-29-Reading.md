@@ -1,0 +1,1 @@
+I read both the children article and the router article twice, and for some reason it doesn't really make sense to me. Not in a way that I am reading a doc manual, but they seem too stand alone for me to meld into what we have been working on. I just need to see and hear how it is implemented for me to understand.
