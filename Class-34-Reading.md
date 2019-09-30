@@ -1,0 +1,1 @@
+RBAC- Role based access control .  Basically a user level control for who has access to what on a given domain. This could be in the read/write/delete realm, but also just access to a certain file or directory. I won't list all of the parts of the reading because it was set up as a cheat sheet from the beginning, but I have it as a reference now.
