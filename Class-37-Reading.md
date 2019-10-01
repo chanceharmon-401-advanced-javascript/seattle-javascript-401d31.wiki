@@ -1,0 +1,1 @@
+React Forms: I read the article a few times, and while the words make technical sense, I don't really understand why? What is wrong with form in the format we are using them now? I will need to see this in action to be able to grasp the difference or why to chose a different method for a different purpose.
